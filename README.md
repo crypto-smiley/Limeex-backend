@@ -1,0 +1,5 @@
+- Setup MongoDB 7 and run: mongod
+- Copy .env.example to .env and edit as needed
+- python -m venv .venv && source .venv/bin/activate
+- pip install -r requirements.txt
+- ./run.sh
